@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Original fictional fixtures for the independent Mousdle Showcase.",
+  "provenance": "Created specifically for this sample from geometric SVG instructions, fictional data and algorithmic triangle-wave tone cues. No source artwork, audio or dataset was copied from the original application or downloaded.",
+  "generator": {
+    "path": "scripts/generate-fixtures.mjs",
+    "sha256": "b5e7af670913f3d1cac10a6a3c6b4650531ab8941acf5f059e1040cce986620b",
+    "command": "node scripts/generate-fixtures.mjs",
+    "networkRequired": false
+  },
+  "audio": {
+    "format": "PCM WAV",
+    "channels": 1,
+    "bitsPerSample": 16,
+    "sampleRate": 11025,
+    "durationSeconds": 6,
+    "construction": "Eight 0.75-second triangle-wave pulses, integer frequencies and amplitude envelopes; no sampled recordings."
+  },
+  "assets": [
+    {
+      "path": "public/audio/melodies/circuit-echo.wav",
+      "kind": "original-procedural-tone-cue",
+      "bytes": 132344,
+      "sha256": "10fc694435a2fa19fbdb98ac792e7e4f44548987745dafb39c49ad22982b8cf1"
+    },
+    {
+      "path": "public/audio/melodies/cloud-steps.wav",
+      "kind": "original-procedural-tone-cue",
+      "bytes": 132344,
+      "sha256": "de4698af4c00e860a40c59c61a6a45d2eb8cffb7d5ae69aedba2199d93d89b7c"
+    },
+    {
+      "path": "public/audio/melodies/copper-pulse.wav",
+      "kind": "original-procedural-tone-cue",
+      "bytes": 132344,
+      "sha256": "a509982c6bb82edfbf0c1f083a78b212fca81f390479df469ae616596cb79d1b"
+    },
+    {
+      "path": "public/audio/melodies/orchard-signal.wav",
+      "kind": "original-procedural-tone-cue",
+      "bytes": 132344,
+      "sha256": "001ec18f1fffc99499a5b9d217fcd5a4e9cf4d5f90d8727d2663c22f9d18f6a2"
+    },
+    {
+      "path": "public/brand.svg",
+      "kind": "original-vector-wordmark",
+      "bytes": 416,
+      "sha256": "655ca2e6a6796df7fd9098fc86f1b8816de9dfa92a27808b5bb296982af61ea8"
+    },
+    {
+      "path": "public/cards/aster_coil.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 636,
+      "sha256": "db2f58af36d37a5b687c254737b9106bb4c22d93f9178217604b3912d9f84eec"
+    },
+    {
+      "path": "public/cards/brio_prism.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 655,
+      "sha256": "968037462920172b7770cada03e2a4ba8f2992a813be4d2be2b00a16308b52ce"
+    },
+    {
+      "path": "public/cards/coda_arc.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 563,
+      "sha256": "c5e05b3723a51b82abe8921f3e83bc8addd0d8d5d13eadee1c60fee36647c511"
+    },
+    {
+      "path": "public/cards/daro_kite.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 614,
+      "sha256": "2f57135f8c3d5b61987cb80a3f7d996593183d8e84489049173845ab1f3c43c1"
+    },
+    {
+      "path": "public/cards/eri_loop.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 726,
+      "sha256": "cfc7ed93f4a7a42edc8ad752e4df211b5a4504b59649539e166fc0cf9df55813"
+    },
+    {
+      "path": "public/cards/faro_grid.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 660,
+      "sha256": "29f916b683fd17fd82feeadf804aa600d7d62e4eb44d8cd1808efdfedafc3a82"
+    },
+    {
+      "path": "public/cards/gala_pin.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 591,
+      "sha256": "3f442aaeef54b2c9aaeea18724235097138a58abb9c136e3465fb9af743c3cfc"
+    },
+    {
+      "path": "public/cards/holo_fern.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 625,
+      "sha256": "74383cd807a9d280788b94cb942a02fef696788882095881b2e6f36ed1b24adb"
+    },
+    {
+      "path": "public/cards/iva_coil.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 612,
+      "sha256": "0e6657abdbf21e897b2deafcb839b858d1aef30979ec2d04b83234854687d0c8"
+    },
+    {
+      "path": "public/cards/juno_beam.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 608,
+      "sha256": "cc512e757b0b2af6644426ebcaa3ebebd5ea628d3c56e56a042052243d9f30b7"
+    },
+    {
+      "path": "public/cards/kori_hex.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 733,
+      "sha256": "b65963079208d5f177cc806ee027eacae0046298b4c5e428cfa481fb749b86d6"
+    },
+    {
+      "path": "public/cards/lio_axis.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 602,
+      "sha256": "442d27f1d7833ec999729f3c26cf31c59160a65d273a093c6ed6f70902f1caf3"
+    },
+    {
+      "path": "public/characters/cloud_foundry/gala_pin.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 283,
+      "sha256": "bad0250e87cee275196caffa34153ece0428db7b22e8879b4421fc1d68cdd4e8"
+    },
+    {
+      "path": "public/characters/cloud_foundry/holo_fern.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 317,
+      "sha256": "bb444bd492f0b85d129875070a5f8e7933996f2277c246240e9eb828df75bf73"
+    },
+    {
+      "path": "public/characters/cloud_foundry/iva_coil.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 304,
+      "sha256": "6a8d026d2f1d64e2e23a4974ebbee82e620cfe2601e64b5ff5b99ff1029344cb"
+    },
+    {
+      "path": "public/characters/copper_bay/aster_coil.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 328,
+      "sha256": "a6bfc5b5a47a658b43e442b8a3df4438f42ca49f15c84731982fa9e91fbfa5e1"
+    },
+    {
+      "path": "public/characters/copper_bay/brio_prism.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 347,
+      "sha256": "49ca5b6654c327800c749257424532b7ca28ba5abaee6fc3e8db2a0077e7dc46"
+    },
+    {
+      "path": "public/characters/copper_bay/coda_arc.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 255,
+      "sha256": "50bb1ec36cb8ff35227485acc48deea966a0d512c5e5d83df73c42c874e0fd2b"
+    },
+    {
+      "path": "public/characters/glass_orchard/daro_kite.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 306,
+      "sha256": "87c185dc78c7e9efc49d72a142ef6f317f9ae27b3524a61c299c0fbf6a3f090b"
+    },
+    {
+      "path": "public/characters/glass_orchard/eri_loop.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 418,
+      "sha256": "b36b3f6d5513a5fa4e89c13b330287e5af9cb1c0b609de9ddbab00db723d8dac"
+    },
+    {
+      "path": "public/characters/glass_orchard/faro_grid.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 352,
+      "sha256": "6422d49762e7963abc5ccc58740472658c95c185312be3fdb2ff484dd686a5e1"
+    },
+    {
+      "path": "public/characters/quiet_circuit/juno_beam.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 300,
+      "sha256": "f41552fa66d5178eb679cfc1f2207af387ec802f8aee15667fc190f624eb0ab8"
+    },
+    {
+      "path": "public/characters/quiet_circuit/kori_hex.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 425,
+      "sha256": "d0397f60d46b7398f45d9709a3c5f50b80a572b2489dec6c8ad5f0988d04f299"
+    },
+    {
+      "path": "public/characters/quiet_circuit/lio_axis.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 294,
+      "sha256": "2c4863e832ec4039385d63ac38e5b0b0c7423546cb2d4d83cb44b520cff77335"
+    },
+    {
+      "path": "public/icon.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 226,
+      "sha256": "729f7d0f8fb5d9869d3c1fbcdc88418291c4a7ff6527c43bf573c9726e3cb5a7"
+    },
+    {
+      "path": "public/silhouette/cloud_foundry/gala_pin.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 283,
+      "sha256": "da73c079d73c357eb77cf9f0efd2a9cb8382e7825abbf8a661fd1e5e45acda93"
+    },
+    {
+      "path": "public/silhouette/cloud_foundry/holo_fern.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 317,
+      "sha256": "5f899df86cf8c8d1a8dcd6191f7e21591e6d1bbd61f6dcca015b9478164eb32a"
+    },
+    {
+      "path": "public/silhouette/cloud_foundry/iva_coil.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 304,
+      "sha256": "78a6674acd93b67d19de44058fcd17971f86f7cc4ffc3f78669eba6cfc19c323"
+    },
+    {
+      "path": "public/silhouette/copper_bay/aster_coil.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 328,
+      "sha256": "5c959635e3717f8869a2466806a64baaf50f15758574972b43e39dbf506f3de1"
+    },
+    {
+      "path": "public/silhouette/copper_bay/brio_prism.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 347,
+      "sha256": "488f7378f7956c9954d7d97095c0e7331f6a3e438888de00559dedf60851eb47"
+    },
+    {
+      "path": "public/silhouette/copper_bay/coda_arc.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 255,
+      "sha256": "6c5efdae0c053bd8c69408fcb659b659f135711dbe6a5e276cf793824ae087a9"
+    },
+    {
+      "path": "public/silhouette/glass_orchard/daro_kite.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 306,
+      "sha256": "9420f02f048ba463ec17790a8edf879ec23b3636d760051580d96dc779f10fab"
+    },
+    {
+      "path": "public/silhouette/glass_orchard/eri_loop.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 418,
+      "sha256": "69705605b395f38696a46590bc22ab9d652dd41b62adc4c6eb4317a554edce33"
+    },
+    {
+      "path": "public/silhouette/glass_orchard/faro_grid.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 352,
+      "sha256": "d54155cb1d5756c5cd15bbfe9390f3bd8388015175e6a35b48e72ddeb7101e42"
+    },
+    {
+      "path": "public/silhouette/quiet_circuit/juno_beam.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 300,
+      "sha256": "74684dcd8d44fb5b9ccc0845723924800290f2bb953c8a507972bf4d4d0db44a"
+    },
+    {
+      "path": "public/silhouette/quiet_circuit/kori_hex.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 425,
+      "sha256": "ee9cf8972bf0c026a2b7d33720f4021e182e21488a5edf6a5a96dafc4d2df8eb"
+    },
+    {
+      "path": "public/silhouette/quiet_circuit/lio_axis.svg",
+      "kind": "original-abstract-vector",
+      "bytes": 294,
+      "sha256": "02526d61c5bf110924cfb8aadaba365cbadeb3ebc2302eac602473156c02562d"
+    },
+    {
+      "path": "src/data/card-pool.json",
+      "kind": "original-fictional-dataset",
+      "bytes": 1287,
+      "sha256": "e3c919a8be7fbffd3e2d914bb9d6f44bc644a04059c1611e0a54fa2414f19312"
+    },
+    {
+      "path": "src/data/characters.json",
+      "kind": "original-fictional-dataset",
+      "bytes": 5019,
+      "sha256": "3bba252271534bb80ce41800f0cfa1cdf0f7b146dca35b9ad69e90f9abc43a0e"
+    },
+    {
+      "path": "src/data/melodies.json",
+      "kind": "original-fictional-dataset",
+      "bytes": 3489,
+      "sha256": "76126487b1e0f7f80502d8d97a029898a230b893cb198b0bebadf78a9e7bec40"
+    }
+  ]
+}

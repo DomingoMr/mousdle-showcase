@@ -1,0 +1,221 @@
+{
+  "scope": "Fictional characters and worlds created for Mousdle Showcase; not a third-party franchise dataset.",
+  "movies": [
+    {
+      "title": "Copper Bay",
+      "year": 2007,
+      "characters": [
+        {
+          "nombre": "Aster Coil",
+          "pelicula": "Copper Bay",
+          "rol": "Protagonista",
+          "especie": "Robot",
+          "poderes": "Sí",
+          "año": 2007,
+          "género": "Neutro",
+          "emojis": [
+            "⚙️",
+            "🟠",
+            "🌀",
+            "🌊",
+            "🔧"
+          ]
+        },
+        {
+          "nombre": "Brio Prism",
+          "pelicula": "Copper Bay",
+          "rol": "Secundario",
+          "especie": "Ser Elemental",
+          "poderes": "No",
+          "año": 2007,
+          "género": "Femenino",
+          "emojis": [
+            "🔶",
+            "✨",
+            "🟧",
+            "🌊",
+            "🔍"
+          ]
+        },
+        {
+          "nombre": "Coda Arc",
+          "pelicula": "Copper Bay",
+          "rol": "Villano",
+          "especie": "Objeto Animado",
+          "poderes": "Sí",
+          "año": 2007,
+          "género": "Masculino",
+          "emojis": [
+            "🌙",
+            "🧲",
+            "🟠",
+            "🌊",
+            "🧰"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Glass Orchard",
+      "year": 2013,
+      "characters": [
+        {
+          "nombre": "Daro Kite",
+          "pelicula": "Glass Orchard",
+          "rol": "Protagonista",
+          "especie": "Robot",
+          "poderes": "No",
+          "año": 2013,
+          "género": "Neutro",
+          "emojis": [
+            "🪁",
+            "🌿",
+            "🔷",
+            "🍃",
+            "💨"
+          ]
+        },
+        {
+          "nombre": "Eri Loop",
+          "pelicula": "Glass Orchard",
+          "rol": "Secundario",
+          "especie": "Ser Elemental",
+          "poderes": "Sí",
+          "año": 2013,
+          "género": "Femenino",
+          "emojis": [
+            "⭕",
+            "🌱",
+            "💧",
+            "🌿",
+            "🔄"
+          ]
+        },
+        {
+          "nombre": "Faro Grid",
+          "pelicula": "Glass Orchard",
+          "rol": "Villano",
+          "especie": "Objeto Animado",
+          "poderes": "No",
+          "año": 2013,
+          "género": "Masculino",
+          "emojis": [
+            "🟩",
+            "📐",
+            "🌳",
+            "🧩",
+            "🔲"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cloud Foundry",
+      "year": 2021,
+      "characters": [
+        {
+          "nombre": "Gala Pin",
+          "pelicula": "Cloud Foundry",
+          "rol": "Protagonista",
+          "especie": "Robot",
+          "poderes": "Sí",
+          "año": 2021,
+          "género": "Neutro",
+          "emojis": [
+            "📍",
+            "☁️",
+            "🌟",
+            "🔵",
+            "🔩"
+          ]
+        },
+        {
+          "nombre": "Holo Fern",
+          "pelicula": "Cloud Foundry",
+          "rol": "Secundario",
+          "especie": "Ser Elemental",
+          "poderes": "No",
+          "año": 2021,
+          "género": "Femenino",
+          "emojis": [
+            "🌿",
+            "☁️",
+            "💠",
+            "🪞",
+            "💨"
+          ]
+        },
+        {
+          "nombre": "Iva Coil",
+          "pelicula": "Cloud Foundry",
+          "rol": "Villano",
+          "especie": "Objeto Animado",
+          "poderes": "Sí",
+          "año": 2021,
+          "género": "Masculino",
+          "emojis": [
+            "🌀",
+            "☁️",
+            "🧵",
+            "🔷",
+            "⚙️"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Quiet Circuit",
+      "year": 2026,
+      "characters": [
+        {
+          "nombre": "Juno Beam",
+          "pelicula": "Quiet Circuit",
+          "rol": "Protagonista",
+          "especie": "Robot",
+          "poderes": "No",
+          "año": 2026,
+          "género": "Neutro",
+          "emojis": [
+            "🔦",
+            "〰️",
+            "🟣",
+            "📡",
+            "✨"
+          ]
+        },
+        {
+          "nombre": "Kori Hex",
+          "pelicula": "Quiet Circuit",
+          "rol": "Secundario",
+          "especie": "Ser Elemental",
+          "poderes": "Sí",
+          "año": 2026,
+          "género": "Femenino",
+          "emojis": [
+            "⬡",
+            "🟪",
+            "🔌",
+            "🧩",
+            "📐"
+          ]
+        },
+        {
+          "nombre": "Lio Axis",
+          "pelicula": "Quiet Circuit",
+          "rol": "Villano",
+          "especie": "Objeto Animado",
+          "poderes": "No",
+          "año": 2026,
+          "género": "Masculino",
+          "emojis": [
+            "➕",
+            "🧭",
+            "🟣",
+            "🔋",
+            "🔀"
+          ]
+        }
+      ]
+    }
+  ]
+}

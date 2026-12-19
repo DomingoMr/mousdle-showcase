@@ -1,0 +1,170 @@
+[
+  {
+    "id": "copper-pulse",
+    "day_number": 1,
+    "metadata": {
+      "titles": {
+        "en_US": "Copper Pulse"
+      },
+      "movies": {
+        "en_US": "Copper Bay"
+      },
+      "release_year": 2007
+    },
+    "search_aliases": [
+      "copper pulse"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "An original synthetic tone cue from the fictional world Copper Bay."
+      ],
+      "audio_source": {
+        "url": "/audio/melodies/copper-pulse.wav",
+        "is_local": true,
+        "clues": [
+          {
+            "attempt": 1,
+            "start_time": 0,
+            "end_time": 3
+          },
+          {
+            "attempt": 2,
+            "start_time": 0,
+            "end_time": 4.5
+          },
+          {
+            "attempt": 3,
+            "start_time": 0,
+            "end_time": 6
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "orchard-signal",
+    "day_number": 2,
+    "metadata": {
+      "titles": {
+        "en_US": "Orchard Signal"
+      },
+      "movies": {
+        "en_US": "Glass Orchard"
+      },
+      "release_year": 2013
+    },
+    "search_aliases": [
+      "orchard signal"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "An original synthetic tone cue from the fictional world Glass Orchard."
+      ],
+      "audio_source": {
+        "url": "/audio/melodies/orchard-signal.wav",
+        "is_local": true,
+        "clues": [
+          {
+            "attempt": 1,
+            "start_time": 0,
+            "end_time": 3
+          },
+          {
+            "attempt": 2,
+            "start_time": 0,
+            "end_time": 4.5
+          },
+          {
+            "attempt": 3,
+            "start_time": 0,
+            "end_time": 6
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cloud-steps",
+    "day_number": 3,
+    "metadata": {
+      "titles": {
+        "en_US": "Cloud Steps"
+      },
+      "movies": {
+        "en_US": "Cloud Foundry"
+      },
+      "release_year": 2021
+    },
+    "search_aliases": [
+      "cloud steps"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "An original synthetic tone cue from the fictional world Cloud Foundry."
+      ],
+      "audio_source": {
+        "url": "/audio/melodies/cloud-steps.wav",
+        "is_local": true,
+        "clues": [
+          {
+            "attempt": 1,
+            "start_time": 0,
+            "end_time": 3
+          },
+          {
+            "attempt": 2,
+            "start_time": 0,
+            "end_time": 4.5
+          },
+          {
+            "attempt": 3,
+            "start_time": 0,
+            "end_time": 6
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "circuit-echo",
+    "day_number": 4,
+    "metadata": {
+      "titles": {
+        "en_US": "Circuit Echo"
+      },
+      "movies": {
+        "en_US": "Quiet Circuit"
+      },
+      "release_year": 2026
+    },
+    "search_aliases": [
+      "circuit echo"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "An original synthetic tone cue from the fictional world Quiet Circuit."
+      ],
+      "audio_source": {
+        "url": "/audio/melodies/circuit-echo.wav",
+        "is_local": true,
+        "clues": [
+          {
+            "attempt": 1,
+            "start_time": 0,
+            "end_time": 3
+          },
+          {
+            "attempt": 2,
+            "start_time": 0,
+            "end_time": 4.5
+          },
+          {
+            "attempt": 3,
+            "start_time": 0,
+            "end_time": 6
+          }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "Aster Coil": [
+    {
+      "id": "aster_coil_panel",
+      "url_imagen": "/cards/aster_coil.svg"
+    }
+  ],
+  "Brio Prism": [
+    {
+      "id": "brio_prism_panel",
+      "url_imagen": "/cards/brio_prism.svg"
+    }
+  ],
+  "Coda Arc": [
+    {
+      "id": "coda_arc_panel",
+      "url_imagen": "/cards/coda_arc.svg"
+    }
+  ],
+  "Daro Kite": [
+    {
+      "id": "daro_kite_panel",
+      "url_imagen": "/cards/daro_kite.svg"
+    }
+  ],
+  "Eri Loop": [
+    {
+      "id": "eri_loop_panel",
+      "url_imagen": "/cards/eri_loop.svg"
+    }
+  ],
+  "Faro Grid": [
+    {
+      "id": "faro_grid_panel",
+      "url_imagen": "/cards/faro_grid.svg"
+    }
+  ],
+  "Gala Pin": [
+    {
+      "id": "gala_pin_panel",
+      "url_imagen": "/cards/gala_pin.svg"
+    }
+  ],
+  "Holo Fern": [
+    {
+      "id": "holo_fern_panel",
+      "url_imagen": "/cards/holo_fern.svg"
+    }
+  ],
+  "Iva Coil": [
+    {
+      "id": "iva_coil_panel",
+      "url_imagen": "/cards/iva_coil.svg"
+    }
+  ],
+  "Juno Beam": [
+    {
+      "id": "juno_beam_panel",
+      "url_imagen": "/cards/juno_beam.svg"
+    }
+  ],
+  "Kori Hex": [
+    {
+      "id": "kori_hex_panel",
+      "url_imagen": "/cards/kori_hex.svg"
+    }
+  ],
+  "Lio Axis": [
+    {
+      "id": "lio_axis_panel",
+      "url_imagen": "/cards/lio_axis.svg"
+    }
+  ]
+}
