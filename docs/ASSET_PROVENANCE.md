@@ -16,4 +16,4 @@ The fixtures were created specifically for this independent sample. No original 
 
 The manifest records 45 files: 42 visual/audio assets and three datasets. It includes SHA-256, byte length, generator path/hash and audio format. The generator is deterministic and performs no network request. Unicode emoji are rendered by system fonts; no external emoji artwork or font file is bundled.
 
-This is a provenance record, not a statement that all possible rights in every related application have been resolved. It covers the contents of this sample. Application-code licensing and third-party package licences are described separately in [the README](../README.md#rights-and-scope) and [notices](../THIRD_PARTY_NOTICES.md).
+The project-created fixtures and their generator follow the same [limited technical-evaluation licence](../LICENSE) as the project's own code. The manifest records their provenance and integrity. Third-party packages retain their own licences and notices, documented in [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md).

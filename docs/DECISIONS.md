@@ -8,6 +8,10 @@ The game UI, deterministic selection, clue progression and ranking flow come fro
 
 The sample has an independent history. Its initial publication date records this packaging and adaptation, not the beginning of the original project.
 
+## Source distribution and technical evaluation
+
+The repository is published as a professional source sample. [LICENSE](../LICENSE) reserves rights while allowing local inspection, building, execution and adaptation for technical evaluation. Product or service use and redistribution beyond the rights provided by GitHub require prior permission. The same policy covers the project-created fictional resources and generator; third-party packages retain their own terms, as recorded in [the notices](../THIRD_PARTY_NOTICES.md).
+
 ## Fictional content with reproducible assets
 
 Twelve abstract characters in four invented worlds let all character-based modes run without the original content. Geometric SVG instructions and short synthesized tone sequences are committed with their generator and manifest. They are intentionally simple, distinguishable fixtures rather than replicas of third-party characters or commercial card layouts.

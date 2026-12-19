@@ -42,4 +42,8 @@ La documentación técnica principal está en inglés: [arquitectura](docs/ARCHI
 
 El ranking usa memoria efímera y se vacía al reiniciar el servidor. El progreso del navegador es independiente. No hay autenticación ni sistema antitrampas: el identificador de jugador y los puntos proceden del cliente. No se presenta la muestra como una clasificación competitiva de confianza.
 
-El código se publica para revisión, sin conceder una licencia general de software libre. Las dependencias mantienen sus licencias. La publicación no acredita permisos de recursos utilizados en otras aplicaciones.
+## Derechos y condiciones de uso
+
+Derechos reservados según [LICENSE](LICENSE), con permiso limitado para descargar, inspeccionar, compilar, ejecutar y adaptar el proyecto localmente para su evaluación técnica. El uso en un producto o servicio y la redistribución fuera de los derechos previstos por GitHub requieren autorización previa.
+
+Esta política se aplica al código propio, al generador y a los recursos ficticios originales de la muestra. Los componentes de terceros conservan sus licencias y avisos; consultar [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). La [procedencia de los recursos](docs/ASSET_PROVENANCE.md) queda documentada por separado.

@@ -58,4 +58,6 @@ The local API is a demonstration, not a trusted competitive leaderboard. A brows
 
 ## Rights and scope
 
-No general open-source licence has been granted for the application code. It is published for review; dependencies retain their respective licences. The [provenance record](docs/ASSET_PROVENANCE.md) identifies the newly generated fixtures. Publication of this sample makes no claim about permissions for resources in any separate application.
+Rights are reserved under [LICENSE](LICENSE), with limited permission to download, inspect, build, run and adapt the project locally for technical evaluation. Use in a product or service and redistribution beyond the rights provided by GitHub require prior permission.
+
+This policy covers the project's own code, fixture generator and original fictional resources. Third-party components retain their own licences and notices; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The [provenance record](docs/ASSET_PROVENANCE.md) documents the sample's resources.
